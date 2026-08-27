@@ -44,13 +44,44 @@ https://supabase.com/dashboard → **New project**
 
 ## 2. 스키마 올리기
 
-로그인은 브라우저 인증이 필요하다(대신 할 수 없다).
+### 방법 A. SQL Editor에 붙여넣기 (권장 — CLI 로그인 불필요)
+
+`supabase/cloud-bootstrap.sql` 한 파일에 마이그레이션 16개가 순서대로 들어 있다.
+
+```
+Supabase 콘솔 > SQL Editor > New query > 파일 전체 붙여넣기 > Run
+```
+
+전체가 하나의 트랜잭션이라 중간에 실패하면 아무것도 적용되지 않는다.
+반쯤 적용된 상태로 남지 않으므로 그냥 원인을 고치고 다시 실행하면 된다.
+
+마지막에 `supabase_migrations.schema_migrations`에 16개 버전을 기록하므로,
+나중에 CLI를 쓰더라도 같은 마이그레이션을 다시 적용하려 하지 않는다.
+
+> 이 파일은 자동 생성물이다. 직접 고치지 말고 마이그레이션을 고친 뒤 다시 만든다.
+> 마이그레이션을 추가했다면 재생성해야 한다.
+
+적용 후 아래가 나와야 정상이다(빈 DB에서 실측 확인한 값).
+
+| 항목 | 값 |
+|---|---:|
+| public 테이블 | 21 |
+| RLS 켜진 테이블 | 21 (전부) |
+| RLS 정책 | 48 |
+| enum 타입 | 24 |
+| 인덱스 | 69 |
+| 추천규칙 seed | 94 |
+
+### 방법 B. CLI
+
+Supabase CLI는 **비-TTY 환경에서 브라우저 로그인을 거부한다.** 에이전트가 대신
+띄워줄 수 없으므로, 직접 터미널에서 실행하거나 액세스 토큰을 발급해 넘겨야 한다.
 
 ```bash
-npx supabase login
+npx supabase login   # 또는 SUPABASE_ACCESS_TOKEN 환경변수
 npx supabase link --project-ref <프로젝트-참조-ID>
-npx supabase db push        # 로컬 마이그레이션 16개를 그대로 적용한다
-npx supabase migration list # 로컬과 원격 목록이 같아야 한다
+npx supabase db push
+npx supabase migration list
 ```
 
 ---
