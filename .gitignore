@@ -1,0 +1,77 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+!.env.example
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# QDB 원본 샘플은 저장소에 포함한다(사용자 결정 2026-08-27).
+# 상업 구독 데이터이고 실제 전화번호가 들어 있으므로 **저장소는 Private으로 유지해야 한다.**
+
+# supabase local
+/supabase/.branches
+/supabase/.temp
+
+# playwright
+/playwright-report/
+/test-results/
+
+# 공공데이터 API 키 파일 (V2 spec 5.4) - 절대 커밋 금지
+secrets/
+*.secret
+*api-key*.txt
+*apikey*.txt
+# 인증키 파일만 제외한다. 키를 커밋해도 배포에 쓰이지 않고(Vercel 환경변수로 들어간다),
+# git 히스토리는 삭제해도 과거 커밋에 남는다. 활용가이드 .docx는 포함한다.
+API/API KEY.txt
+
+# QDB 원본 xlsx는 실제 업체 12만 건의 상호·주소·전화번호를 담고 있다.
+# 저장소가 Public인 동안에는 절대 커밋하지 않는다 — 한 번 올라가면 삭제해도
+# git 히스토리와 GitHub 캐시에 남아 되돌릴 수 없다.
+#
+# 저장소를 Private으로 바꾼 뒤 아래 두 줄을 지우면 커밋할 수 있다.
+# 커밋해 둔 상태는 로컬 브랜치 data-included에 보관되어 있다.
+/qdb-samples/
+
+# 루트에 둔 인증키 메모. GitHub 시크릿 스캐너가 실제로 푸시를 차단한 파일이다.
+# 키 파일은 이름을 바꿔가며 늘어나므로 개별 파일이 아니라 패턴으로 막는다.
+AI KEY.txt
+*KEY*.txt
+*key*.txt
+!*keyword*.txt

@@ -1,0 +1,3 @@
+-- 로컬 개발용 시드 데이터.
+-- 추천·제외 규칙(recommendation_rules) 기본값은 PRODUCT_SPEC.md 8.2/8.3을 기준으로
+-- Phase 3(추천엔진)에서 채운다. 지금은 스키마만 준비한다.

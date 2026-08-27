@@ -1,0 +1,1556 @@
+[
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110001",
+    "sgguNm": "강남구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110002",
+    "sgguNm": "강동구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110003",
+    "sgguNm": "강서구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110004",
+    "sgguNm": "관악구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110005",
+    "sgguNm": "구로구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110006",
+    "sgguNm": "도봉구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110007",
+    "sgguNm": "동대문구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110008",
+    "sgguNm": "동작구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110009",
+    "sgguNm": "마포구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110010",
+    "sgguNm": "서대문구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110011",
+    "sgguNm": "성동구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110012",
+    "sgguNm": "성북구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110013",
+    "sgguNm": "영등포구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110014",
+    "sgguNm": "용산구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110015",
+    "sgguNm": "은평구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110016",
+    "sgguNm": "종로구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110017",
+    "sgguNm": "중구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110018",
+    "sgguNm": "송파구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110019",
+    "sgguNm": "중랑구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110020",
+    "sgguNm": "양천구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110021",
+    "sgguNm": "서초구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110022",
+    "sgguNm": "노원구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110023",
+    "sgguNm": "광진구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110024",
+    "sgguNm": "강북구"
+  },
+  {
+    "sidoCd": "110000",
+    "sidoNm": "서울",
+    "sgguCd": "110025",
+    "sgguNm": "금천구"
+  },
+  {
+    "sidoCd": "210000",
+    "sidoNm": "부산",
+    "sgguCd": "210001",
+    "sgguNm": "부산남구"
+  },
+  {
+    "sidoCd": "210000",
+    "sidoNm": "부산",
+    "sgguCd": "210002",
+    "sgguNm": "부산동구"
+  },
+  {
+    "sidoCd": "210000",
+    "sidoNm": "부산",
+    "sgguCd": "210003",
+    "sgguNm": "부산동래구"
+  },
+  {
+    "sidoCd": "210000",
+    "sidoNm": "부산",
+    "sgguCd": "210004",
+    "sgguNm": "부산진구"
+  },
+  {
+    "sidoCd": "210000",
+    "sidoNm": "부산",
+    "sgguCd": "210005",
+    "sgguNm": "부산북구"
+  },
+  {
+    "sidoCd": "210000",
+    "sidoNm": "부산",
+    "sgguCd": "210006",
+    "sgguNm": "부산서구"
+  },
+  {
+    "sidoCd": "210000",
+    "sidoNm": "부산",
+    "sgguCd": "210007",
+    "sgguNm": "부산영도구"
+  },
+  {
+    "sidoCd": "210000",
+    "sidoNm": "부산",
+    "sgguCd": "210008",
+    "sgguNm": "부산중구"
+  },
+  {
+    "sidoCd": "210000",
+    "sidoNm": "부산",
+    "sgguCd": "210009",
+    "sgguNm": "부산해운대구"
+  },
+  {
+    "sidoCd": "210000",
+    "sidoNm": "부산",
+    "sgguCd": "210010",
+    "sgguNm": "부산사하구"
+  },
+  {
+    "sidoCd": "210000",
+    "sidoNm": "부산",
+    "sgguCd": "210011",
+    "sgguNm": "부산금정구"
+  },
+  {
+    "sidoCd": "210000",
+    "sidoNm": "부산",
+    "sgguCd": "210012",
+    "sgguNm": "부산강서구"
+  },
+  {
+    "sidoCd": "210000",
+    "sidoNm": "부산",
+    "sgguCd": "210013",
+    "sgguNm": "부산연제구"
+  },
+  {
+    "sidoCd": "210000",
+    "sidoNm": "부산",
+    "sgguCd": "210014",
+    "sgguNm": "부산수영구"
+  },
+  {
+    "sidoCd": "210000",
+    "sidoNm": "부산",
+    "sgguCd": "210015",
+    "sgguNm": "부산사상구"
+  },
+  {
+    "sidoCd": "210000",
+    "sidoNm": "부산",
+    "sgguCd": "210100",
+    "sgguNm": "부산기장군"
+  },
+  {
+    "sidoCd": "220000",
+    "sidoNm": "인천",
+    "sgguCd": "220001",
+    "sgguNm": "인천미추홀구"
+  },
+  {
+    "sidoCd": "220000",
+    "sidoNm": "인천",
+    "sgguCd": "220003",
+    "sgguNm": "인천부평구"
+  },
+  {
+    "sidoCd": "220000",
+    "sidoNm": "인천",
+    "sgguCd": "220006",
+    "sgguNm": "인천남동구"
+  },
+  {
+    "sidoCd": "220000",
+    "sidoNm": "인천",
+    "sgguCd": "220007",
+    "sgguNm": "인천연수구"
+  },
+  {
+    "sidoCd": "220000",
+    "sidoNm": "인천",
+    "sgguCd": "220008",
+    "sgguNm": "인천계양구"
+  },
+  {
+    "sidoCd": "220000",
+    "sidoNm": "인천",
+    "sgguCd": "220009",
+    "sgguNm": "인천영종구"
+  },
+  {
+    "sidoCd": "220000",
+    "sidoNm": "인천",
+    "sgguCd": "220010",
+    "sgguNm": "인천제물포구"
+  },
+  {
+    "sidoCd": "220000",
+    "sidoNm": "인천",
+    "sgguCd": "220011",
+    "sgguNm": "인천서해구"
+  },
+  {
+    "sidoCd": "220000",
+    "sidoNm": "인천",
+    "sgguCd": "220012",
+    "sgguNm": "인천검단구"
+  },
+  {
+    "sidoCd": "220000",
+    "sidoNm": "인천",
+    "sgguCd": "220100",
+    "sgguNm": "인천강화군"
+  },
+  {
+    "sidoCd": "220000",
+    "sidoNm": "인천",
+    "sgguCd": "220200",
+    "sgguNm": "인천옹진군"
+  },
+  {
+    "sidoCd": "230000",
+    "sidoNm": "대구",
+    "sgguCd": "230001",
+    "sgguNm": "대구남구"
+  },
+  {
+    "sidoCd": "230000",
+    "sidoNm": "대구",
+    "sgguCd": "230002",
+    "sgguNm": "대구동구"
+  },
+  {
+    "sidoCd": "230000",
+    "sidoNm": "대구",
+    "sgguCd": "230003",
+    "sgguNm": "대구북구"
+  },
+  {
+    "sidoCd": "230000",
+    "sidoNm": "대구",
+    "sgguCd": "230004",
+    "sgguNm": "대구서구"
+  },
+  {
+    "sidoCd": "230000",
+    "sidoNm": "대구",
+    "sgguCd": "230005",
+    "sgguNm": "대구수성구"
+  },
+  {
+    "sidoCd": "230000",
+    "sidoNm": "대구",
+    "sgguCd": "230006",
+    "sgguNm": "대구중구"
+  },
+  {
+    "sidoCd": "230000",
+    "sidoNm": "대구",
+    "sgguCd": "230007",
+    "sgguNm": "대구달서구"
+  },
+  {
+    "sidoCd": "230000",
+    "sidoNm": "대구",
+    "sgguCd": "230100",
+    "sgguNm": "대구달성군"
+  },
+  {
+    "sidoCd": "230000",
+    "sidoNm": "대구",
+    "sgguCd": "230200",
+    "sgguNm": "대구군위군"
+  },
+  {
+    "sidoCd": "240000",
+    "sidoNm": "광주",
+    "sgguCd": "240001",
+    "sgguNm": "광주동구"
+  },
+  {
+    "sidoCd": "240000",
+    "sidoNm": "광주",
+    "sgguCd": "240002",
+    "sgguNm": "광주북구"
+  },
+  {
+    "sidoCd": "250000",
+    "sidoNm": "대전",
+    "sgguCd": "250001",
+    "sgguNm": "대전유성구"
+  },
+  {
+    "sidoCd": "250000",
+    "sidoNm": "대전",
+    "sgguCd": "250002",
+    "sgguNm": "대전대덕구"
+  },
+  {
+    "sidoCd": "250000",
+    "sidoNm": "대전",
+    "sgguCd": "250003",
+    "sgguNm": "대전서구"
+  },
+  {
+    "sidoCd": "250000",
+    "sidoNm": "대전",
+    "sgguCd": "250004",
+    "sgguNm": "대전동구"
+  },
+  {
+    "sidoCd": "250000",
+    "sidoNm": "대전",
+    "sgguCd": "250005",
+    "sgguNm": "대전중구"
+  },
+  {
+    "sidoCd": "260000",
+    "sidoNm": "울산",
+    "sgguCd": "260001",
+    "sgguNm": "울산남구"
+  },
+  {
+    "sidoCd": "260000",
+    "sidoNm": "울산",
+    "sgguCd": "260002",
+    "sgguNm": "울산동구"
+  },
+  {
+    "sidoCd": "260000",
+    "sidoNm": "울산",
+    "sgguCd": "260003",
+    "sgguNm": "울산중구"
+  },
+  {
+    "sidoCd": "260000",
+    "sidoNm": "울산",
+    "sgguCd": "260004",
+    "sgguNm": "울산북구"
+  },
+  {
+    "sidoCd": "260000",
+    "sidoNm": "울산",
+    "sgguCd": "260100",
+    "sgguNm": "울산울주군"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "310001",
+    "sgguNm": "가평군"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "310009",
+    "sgguNm": "양평군"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "310011",
+    "sgguNm": "연천군"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "310100",
+    "sgguNm": "광명시"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "310200",
+    "sgguNm": "동두천시"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "310301",
+    "sgguNm": "부천소사구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "310302",
+    "sgguNm": "부천오정구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "310303",
+    "sgguNm": "부천원미구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "310401",
+    "sgguNm": "성남수정구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "310402",
+    "sgguNm": "성남중원구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "310403",
+    "sgguNm": "성남분당구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "310601",
+    "sgguNm": "수원권선구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "310602",
+    "sgguNm": "수원장안구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "310603",
+    "sgguNm": "수원팔달구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "310604",
+    "sgguNm": "수원영통구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "310701",
+    "sgguNm": "안양만안구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "310702",
+    "sgguNm": "안양동안구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "310800",
+    "sgguNm": "의정부시"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "310900",
+    "sgguNm": "과천시"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "311000",
+    "sgguNm": "구리시"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "311101",
+    "sgguNm": "안산단원구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "311102",
+    "sgguNm": "안산상록구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "311200",
+    "sgguNm": "평택시"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "311300",
+    "sgguNm": "하남시"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "311400",
+    "sgguNm": "군포시"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "311500",
+    "sgguNm": "남양주시"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "311600",
+    "sgguNm": "의왕시"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "311700",
+    "sgguNm": "시흥시"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "311800",
+    "sgguNm": "오산시"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "311901",
+    "sgguNm": "고양덕양구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "311902",
+    "sgguNm": "고양일산서구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "311903",
+    "sgguNm": "고양일산동구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "312001",
+    "sgguNm": "용인기흥구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "312002",
+    "sgguNm": "용인수지구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "312003",
+    "sgguNm": "용인처인구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "312100",
+    "sgguNm": "이천시"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "312200",
+    "sgguNm": "파주시"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "312300",
+    "sgguNm": "김포시"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "312400",
+    "sgguNm": "안성시"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "312500",
+    "sgguNm": "화성시"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "312501",
+    "sgguNm": "화성만세구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "312502",
+    "sgguNm": "화성효행구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "312503",
+    "sgguNm": "화성병점구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "312504",
+    "sgguNm": "화성동탄구"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "312600",
+    "sgguNm": "광주시"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "312700",
+    "sgguNm": "양주시"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "312800",
+    "sgguNm": "포천시"
+  },
+  {
+    "sidoCd": "310000",
+    "sidoNm": "경기",
+    "sgguCd": "312900",
+    "sgguNm": "여주시"
+  },
+  {
+    "sidoCd": "320000",
+    "sidoNm": "강원",
+    "sgguCd": "320001",
+    "sgguNm": "고성군"
+  },
+  {
+    "sidoCd": "320000",
+    "sidoNm": "강원",
+    "sgguCd": "320004",
+    "sgguNm": "양구군"
+  },
+  {
+    "sidoCd": "320000",
+    "sidoNm": "강원",
+    "sgguCd": "320005",
+    "sgguNm": "양양군"
+  },
+  {
+    "sidoCd": "320000",
+    "sidoNm": "강원",
+    "sgguCd": "320006",
+    "sgguNm": "영월군"
+  },
+  {
+    "sidoCd": "320000",
+    "sidoNm": "강원",
+    "sgguCd": "320008",
+    "sgguNm": "인제군"
+  },
+  {
+    "sidoCd": "320000",
+    "sidoNm": "강원",
+    "sgguCd": "320009",
+    "sgguNm": "정선군"
+  },
+  {
+    "sidoCd": "320000",
+    "sidoNm": "강원",
+    "sgguCd": "320010",
+    "sgguNm": "철원군"
+  },
+  {
+    "sidoCd": "320000",
+    "sidoNm": "강원",
+    "sgguCd": "320012",
+    "sgguNm": "평창군"
+  },
+  {
+    "sidoCd": "320000",
+    "sidoNm": "강원",
+    "sgguCd": "320013",
+    "sgguNm": "홍천군"
+  },
+  {
+    "sidoCd": "320000",
+    "sidoNm": "강원",
+    "sgguCd": "320014",
+    "sgguNm": "화천군"
+  },
+  {
+    "sidoCd": "320000",
+    "sidoNm": "강원",
+    "sgguCd": "320015",
+    "sgguNm": "횡성군"
+  },
+  {
+    "sidoCd": "320000",
+    "sidoNm": "강원",
+    "sgguCd": "320100",
+    "sgguNm": "강릉시"
+  },
+  {
+    "sidoCd": "320000",
+    "sidoNm": "강원",
+    "sgguCd": "320200",
+    "sgguNm": "동해시"
+  },
+  {
+    "sidoCd": "320000",
+    "sidoNm": "강원",
+    "sgguCd": "320300",
+    "sgguNm": "속초시"
+  },
+  {
+    "sidoCd": "320000",
+    "sidoNm": "강원",
+    "sgguCd": "320400",
+    "sgguNm": "원주시"
+  },
+  {
+    "sidoCd": "320000",
+    "sidoNm": "강원",
+    "sgguCd": "320500",
+    "sgguNm": "춘천시"
+  },
+  {
+    "sidoCd": "320000",
+    "sidoNm": "강원",
+    "sgguCd": "320600",
+    "sgguNm": "태백시"
+  },
+  {
+    "sidoCd": "320000",
+    "sidoNm": "강원",
+    "sgguCd": "320700",
+    "sgguNm": "삼척시"
+  },
+  {
+    "sidoCd": "330000",
+    "sidoNm": "충북",
+    "sgguCd": "330001",
+    "sgguNm": "괴산군"
+  },
+  {
+    "sidoCd": "330000",
+    "sidoNm": "충북",
+    "sgguCd": "330002",
+    "sgguNm": "단양군"
+  },
+  {
+    "sidoCd": "330000",
+    "sidoNm": "충북",
+    "sgguCd": "330003",
+    "sgguNm": "보은군"
+  },
+  {
+    "sidoCd": "330000",
+    "sidoNm": "충북",
+    "sgguCd": "330004",
+    "sgguNm": "영동군"
+  },
+  {
+    "sidoCd": "330000",
+    "sidoNm": "충북",
+    "sgguCd": "330005",
+    "sgguNm": "옥천군"
+  },
+  {
+    "sidoCd": "330000",
+    "sidoNm": "충북",
+    "sgguCd": "330006",
+    "sgguNm": "음성군"
+  },
+  {
+    "sidoCd": "330000",
+    "sidoNm": "충북",
+    "sgguCd": "330009",
+    "sgguNm": "진천군"
+  },
+  {
+    "sidoCd": "330000",
+    "sidoNm": "충북",
+    "sgguCd": "330011",
+    "sgguNm": "증평군"
+  },
+  {
+    "sidoCd": "330000",
+    "sidoNm": "충북",
+    "sgguCd": "330101",
+    "sgguNm": "청주상당구"
+  },
+  {
+    "sidoCd": "330000",
+    "sidoNm": "충북",
+    "sgguCd": "330102",
+    "sgguNm": "청주흥덕구"
+  },
+  {
+    "sidoCd": "330000",
+    "sidoNm": "충북",
+    "sgguCd": "330103",
+    "sgguNm": "청주청원구"
+  },
+  {
+    "sidoCd": "330000",
+    "sidoNm": "충북",
+    "sgguCd": "330104",
+    "sgguNm": "청주서원구"
+  },
+  {
+    "sidoCd": "330000",
+    "sidoNm": "충북",
+    "sgguCd": "330200",
+    "sgguNm": "충주시"
+  },
+  {
+    "sidoCd": "330000",
+    "sidoNm": "충북",
+    "sgguCd": "330300",
+    "sgguNm": "제천시"
+  },
+  {
+    "sidoCd": "340000",
+    "sidoNm": "충남",
+    "sgguCd": "340002",
+    "sgguNm": "금산군"
+  },
+  {
+    "sidoCd": "340000",
+    "sidoNm": "충남",
+    "sgguCd": "340007",
+    "sgguNm": "부여군"
+  },
+  {
+    "sidoCd": "340000",
+    "sidoNm": "충남",
+    "sgguCd": "340009",
+    "sgguNm": "서천군"
+  },
+  {
+    "sidoCd": "340000",
+    "sidoNm": "충남",
+    "sgguCd": "340012",
+    "sgguNm": "예산군"
+  },
+  {
+    "sidoCd": "340000",
+    "sidoNm": "충남",
+    "sgguCd": "340014",
+    "sgguNm": "청양군"
+  },
+  {
+    "sidoCd": "340000",
+    "sidoNm": "충남",
+    "sgguCd": "340015",
+    "sgguNm": "홍성군"
+  },
+  {
+    "sidoCd": "340000",
+    "sidoNm": "충남",
+    "sgguCd": "340016",
+    "sgguNm": "태안군"
+  },
+  {
+    "sidoCd": "340000",
+    "sidoNm": "충남",
+    "sgguCd": "340201",
+    "sgguNm": "천안서북구"
+  },
+  {
+    "sidoCd": "340000",
+    "sidoNm": "충남",
+    "sgguCd": "340202",
+    "sgguNm": "천안동남구"
+  },
+  {
+    "sidoCd": "340000",
+    "sidoNm": "충남",
+    "sgguCd": "340300",
+    "sgguNm": "공주시"
+  },
+  {
+    "sidoCd": "340000",
+    "sidoNm": "충남",
+    "sgguCd": "340400",
+    "sgguNm": "보령시"
+  },
+  {
+    "sidoCd": "340000",
+    "sidoNm": "충남",
+    "sgguCd": "340500",
+    "sgguNm": "아산시"
+  },
+  {
+    "sidoCd": "340000",
+    "sidoNm": "충남",
+    "sgguCd": "340600",
+    "sgguNm": "서산시"
+  },
+  {
+    "sidoCd": "340000",
+    "sidoNm": "충남",
+    "sgguCd": "340700",
+    "sgguNm": "논산시"
+  },
+  {
+    "sidoCd": "340000",
+    "sidoNm": "충남",
+    "sgguCd": "340800",
+    "sgguNm": "계룡시"
+  },
+  {
+    "sidoCd": "340000",
+    "sidoNm": "충남",
+    "sgguCd": "340900",
+    "sgguNm": "당진시"
+  },
+  {
+    "sidoCd": "350000",
+    "sidoNm": "전북",
+    "sgguCd": "350001",
+    "sgguNm": "고창군"
+  },
+  {
+    "sidoCd": "350000",
+    "sidoNm": "전북",
+    "sgguCd": "350004",
+    "sgguNm": "무주군"
+  },
+  {
+    "sidoCd": "350000",
+    "sidoNm": "전북",
+    "sgguCd": "350005",
+    "sgguNm": "부안군"
+  },
+  {
+    "sidoCd": "350000",
+    "sidoNm": "전북",
+    "sgguCd": "350006",
+    "sgguNm": "순창군"
+  },
+  {
+    "sidoCd": "350000",
+    "sidoNm": "전북",
+    "sgguCd": "350008",
+    "sgguNm": "완주군"
+  },
+  {
+    "sidoCd": "350000",
+    "sidoNm": "전북",
+    "sgguCd": "350010",
+    "sgguNm": "임실군"
+  },
+  {
+    "sidoCd": "350000",
+    "sidoNm": "전북",
+    "sgguCd": "350011",
+    "sgguNm": "장수군"
+  },
+  {
+    "sidoCd": "350000",
+    "sidoNm": "전북",
+    "sgguCd": "350013",
+    "sgguNm": "진안군"
+  },
+  {
+    "sidoCd": "350000",
+    "sidoNm": "전북",
+    "sgguCd": "350100",
+    "sgguNm": "군산시"
+  },
+  {
+    "sidoCd": "350000",
+    "sidoNm": "전북",
+    "sgguCd": "350200",
+    "sgguNm": "남원시"
+  },
+  {
+    "sidoCd": "350000",
+    "sidoNm": "전북",
+    "sgguCd": "350300",
+    "sgguNm": "익산시"
+  },
+  {
+    "sidoCd": "350000",
+    "sidoNm": "전북",
+    "sgguCd": "350401",
+    "sgguNm": "전주완산구"
+  },
+  {
+    "sidoCd": "350000",
+    "sidoNm": "전북",
+    "sgguCd": "350402",
+    "sgguNm": "전주덕진구"
+  },
+  {
+    "sidoCd": "350000",
+    "sidoNm": "전북",
+    "sgguCd": "350500",
+    "sgguNm": "정읍시"
+  },
+  {
+    "sidoCd": "350000",
+    "sidoNm": "전북",
+    "sgguCd": "350600",
+    "sgguNm": "김제시"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360001",
+    "sgguNm": "강진군"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360002",
+    "sgguNm": "고흥군"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360003",
+    "sgguNm": "곡성군"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360006",
+    "sgguNm": "구례군"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360008",
+    "sgguNm": "담양군"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360009",
+    "sgguNm": "무안군"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360010",
+    "sgguNm": "보성군"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360012",
+    "sgguNm": "신안군"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360014",
+    "sgguNm": "영광군"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360015",
+    "sgguNm": "영암군"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360016",
+    "sgguNm": "완도군"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360017",
+    "sgguNm": "장성군"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360018",
+    "sgguNm": "장흥군"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360019",
+    "sgguNm": "진도군"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360020",
+    "sgguNm": "함평군"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360021",
+    "sgguNm": "해남군"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360022",
+    "sgguNm": "화순군"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360200",
+    "sgguNm": "나주시"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360300",
+    "sgguNm": "목포시"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360400",
+    "sgguNm": "순천시"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360500",
+    "sgguNm": "여수시"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360700",
+    "sgguNm": "광양시"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360801",
+    "sgguNm": "광주동구"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360802",
+    "sgguNm": "광주북구"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360803",
+    "sgguNm": "광주서구"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360804",
+    "sgguNm": "광주광산구"
+  },
+  {
+    "sidoCd": "360000",
+    "sidoNm": "전남광주",
+    "sgguCd": "360805",
+    "sgguNm": "광주남구"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370002",
+    "sgguNm": "고령군"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370007",
+    "sgguNm": "봉화군"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370010",
+    "sgguNm": "성주군"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370012",
+    "sgguNm": "영덕군"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370013",
+    "sgguNm": "영양군"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370017",
+    "sgguNm": "예천군"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370018",
+    "sgguNm": "울릉군"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370019",
+    "sgguNm": "울진군"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370021",
+    "sgguNm": "의성군"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370022",
+    "sgguNm": "청도군"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370023",
+    "sgguNm": "청송군"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370024",
+    "sgguNm": "칠곡군"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370100",
+    "sgguNm": "경주시"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370200",
+    "sgguNm": "구미시"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370300",
+    "sgguNm": "김천시"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370400",
+    "sgguNm": "안동시"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370500",
+    "sgguNm": "영주시"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370600",
+    "sgguNm": "영천시"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370701",
+    "sgguNm": "포항남구"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370702",
+    "sgguNm": "포항북구"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370800",
+    "sgguNm": "문경시"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "370900",
+    "sgguNm": "상주시"
+  },
+  {
+    "sidoCd": "370000",
+    "sidoNm": "경북",
+    "sgguCd": "371000",
+    "sgguNm": "경산시"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "380002",
+    "sgguNm": "거창군"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "380003",
+    "sgguNm": "고성군"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "380005",
+    "sgguNm": "남해군"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "380008",
+    "sgguNm": "산청군"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "380011",
+    "sgguNm": "의령군"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "380014",
+    "sgguNm": "창녕군"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "380016",
+    "sgguNm": "하동군"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "380017",
+    "sgguNm": "함안군"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "380018",
+    "sgguNm": "함양군"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "380019",
+    "sgguNm": "합천군"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "380100",
+    "sgguNm": "김해시"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "380300",
+    "sgguNm": "사천시"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "380500",
+    "sgguNm": "진주시"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "380701",
+    "sgguNm": "창원마산회원구"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "380702",
+    "sgguNm": "창원마산합포구"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "380703",
+    "sgguNm": "창원진해구"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "380704",
+    "sgguNm": "창원의창구"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "380705",
+    "sgguNm": "창원성산구"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "380800",
+    "sgguNm": "통영시"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "380900",
+    "sgguNm": "밀양시"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "381000",
+    "sgguNm": "거제시"
+  },
+  {
+    "sidoCd": "380000",
+    "sidoNm": "경남",
+    "sgguCd": "381100",
+    "sgguNm": "양산시"
+  },
+  {
+    "sidoCd": "390000",
+    "sidoNm": "제주",
+    "sgguCd": "390100",
+    "sgguNm": "서귀포시"
+  },
+  {
+    "sidoCd": "390000",
+    "sidoNm": "제주",
+    "sgguCd": "390200",
+    "sgguNm": "제주시"
+  },
+  {
+    "sidoCd": "410000",
+    "sidoNm": "세종시",
+    "sgguCd": "410000",
+    "sgguNm": "세종시"
+  }
+]
