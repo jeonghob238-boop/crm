@@ -9,7 +9,7 @@
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:db": "supabase test db"
+    "test:db": "npx --no-install supabase test db"
   },
   "dependencies": {
     "@base-ui/react": "^1.7.0",
